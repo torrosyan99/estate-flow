@@ -1,2 +1,7 @@
-<h1>footer</h1>
+<footer></footer>
 <?php
+wp_footer();
+?>
+
+</body>
+</html>

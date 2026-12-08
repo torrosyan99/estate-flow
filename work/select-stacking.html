@@ -1,0 +1,73 @@
+<div id="estate-stacking-example">
+  <label class="form-check">
+    <input class="form-check-input" type="checkbox">
+    <span class="form-check-label">Добавить <code>z-10</code> всей форме</span>
+  </label>
+  <div class="stack-scene" aria-label="Открытый список частично пересекается с плашкой карточки">
+    <div class="stack-form">
+      <div class="stack-shifted">
+        <div class="stack-trigger">Выбрать район ↓</div>
+        <ul class="stack-options" aria-label="Районы">
+          <li>Центр</li>
+          <li>Северный район</li>
+          <li>Южный район</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stack-card">Карточка <code>z-2</code></div>
+  </div>
+  <p class="stack-behind">Сверху карточка. Она закрывает часть списка.</p>
+  <p class="stack-in-front">Сверху форма. Весь список виден.</p>
+</div>
+<style>
+  #estate-stacking-example .stack-scene {
+    position: relative;
+    isolation: isolate;
+    min-height: 12rem;
+    margin-block: calc(var(--font-size-base) * 0.5);
+  }
+  #estate-stacking-example .stack-form {
+    position: absolute;
+    inset: 0 auto auto 4%;
+    width: 59%;
+  }
+  #estate-stacking-example .stack-shifted {
+    translate: 0 0.75rem;
+  }
+  #estate-stacking-example .stack-trigger,
+  #estate-stacking-example .stack-options {
+    text-align: center;
+    padding: 0.55rem;
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+  #estate-stacking-example .stack-options {
+    position: absolute;
+    z-index: 20;
+    inset: calc(100% + 0.25rem) 0 auto;
+    list-style: none;
+    margin: 0;
+    display: grid;
+    gap: 0.35rem;
+  }
+  #estate-stacking-example .stack-card {
+    position: absolute;
+    z-index: 2;
+    inset: 5rem 4% 0 32%;
+    padding: 0.7rem;
+    background: var(--secondary);
+    color: var(--secondary-foreground);
+    border: 1px solid var(--border);
+    text-align: end;
+  }
+  #estate-stacking-example .stack-in-front,
+  #estate-stacking-example:has(input:checked) .stack-behind {
+    display: none;
+  }
+  #estate-stacking-example:has(input:checked) .stack-form {
+    z-index: 10;
+  }
+  #estate-stacking-example:has(input:checked) .stack-in-front {
+    display: block;
+  }
+</style>

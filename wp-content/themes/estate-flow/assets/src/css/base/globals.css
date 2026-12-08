@@ -1,0 +1,58 @@
+@theme {
+    --font-manrope: "Manrope", system-ui, sans-serif;
+
+    --color-primary: #10233F;
+    --color-accent: #1858D8;
+    --color-page: #F6F8FB;
+    --color-surface: #FFFFFF;
+    --color-muted: #65748B;
+    --color-line: #DFE6EF;
+    --color-footer: #0C1C33;
+
+    --shadow-default:  rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    --radius-button: 8px;
+}
+
+
+@layer base {
+    html {
+        @apply scrollbar-gutter-stable
+    }
+
+    body {
+        @apply font-manrope font-medium   overflow-x-clip text-primary bg-page;
+
+    }
+
+    button, a {
+        @apply cursor-pointer transition-[background-color,color] duration-300
+    }
+
+    section {
+        @apply pt-20 max-md:pt-12 first:pt-0
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-extrabold
+    }
+
+    h1 {
+        @apply text-6xl max-md:text-4xl
+    }
+
+    h2 {
+        @apply text-5xl max-md:text-4xl
+    }
+
+    h3 {
+        @apply text-4xl max-md:text-3xl
+    }
+
+    h4 {
+        @apply text-3xl max-md:text-2xl
+    }
+
+    h5 {
+        @apply text-2xl max-md:text-xl
+    }
+}

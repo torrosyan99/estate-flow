@@ -1,0 +1,6 @@
+@layer components {
+    .eyebrow {
+        @apply flex flex-wrap items-center tracking-widest text-sm font-semibold gap-2
+        before:size-2 before:rounded-full before:bg-accent before:shrink-0 max-md:text-[10px]
+    }
+}

@@ -1,0 +1,13 @@
+@layer components {
+    .icon {
+        @apply rounded-md size-10 grid place-items-center;
+    }
+
+    .icon svg {
+        @apply shrink-0
+    }
+
+    .icon.icon-accent {
+        @apply bg-accent/20 text-accent;
+    }
+}

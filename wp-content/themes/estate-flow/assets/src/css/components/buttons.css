@@ -1,0 +1,17 @@
+@layer components {
+    .btn {
+        @apply px-4 h-15 inline-flex items-center justify-center gap-2 bg-accent
+        rounded-button font-semibold text-surface transition-[background-color] text-nowrap hover:bg-accent/80
+    }
+
+    .btn-outline {
+        @apply px-4 h-10 inline-flex items-center justify-center gap-2 border border-line rounded-button
+        font-semibold transition-[background-color,color]  hover:bg-primary hover:text-page;
+    }
+
+  .btn-arrow {
+    @apply inline-flex items-center gap-2 text-accent font-semibold;
+  }
+
+}
+
