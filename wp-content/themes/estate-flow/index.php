@@ -1,4 +1,5 @@
 <?php get_header(); ?>
-
-<h1><?php bloginfo('name'); ?></h1>
-<?php
+<main>
+    <h1><?php bloginfo('name'); ?></h1>
+</main>
+<?php get_footer(); ?>

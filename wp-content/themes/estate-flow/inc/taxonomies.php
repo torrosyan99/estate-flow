@@ -3,7 +3,7 @@
 function estateflow_register_taxonomies() {
     register_taxonomy('property_type', 'property', array(
         'label' => 'Тип недвижемости',
-        'hierarchical' => false,
+        'hierarchical' => true,
         'show_in_rest' => true,
         'show_admin_column' => true,
     ));
@@ -17,7 +17,7 @@ function estateflow_register_taxonomies() {
 
     register_taxonomy('property_offer', 'property', [
         'label'        => 'Тип предложения',
-        'hierarchical' => false,
+        'hierarchical' => true,
         'show_in_rest' => true,
         'show_admin_column' => true,
     ]);

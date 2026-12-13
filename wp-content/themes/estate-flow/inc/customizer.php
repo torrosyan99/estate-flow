@@ -14,6 +14,21 @@ function estateflow_customize_register($wp_customize) {
         'type' => 'text',
     ]);
 
+    $wp_customize->add_setting('footer_logo', [
+        'sanitize_callback' => 'absint',
+    ]);
+
+    $wp_customize->add_control(
+        new WP_Customize_Media_Control(
+            $wp_customize,
+            'footer_logo',
+            [
+                'label' => 'Логотип подвала',
+                'section' => 'title_tagline',
+                'mime_type' => 'image',
+            ]
+        )
+    );
 
 }
 

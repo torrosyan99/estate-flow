@@ -1,0 +1,17 @@
+@layer components {
+    .header-menu {
+        @apply flex items-center gap-4
+        max-md:flex-col max-md:items-start;
+    }
+
+    .header-menu a {
+        @apply h-20 flex items-center font-semibold
+        text-muted border-y-2 border-transparent
+        hover:text-accent hover:border-b-accent
+        max-md:h-auto max-md:border-none;
+    }
+
+    .header-menu .current-menu-item > a {
+        @apply text-accent border-b-accent;
+    }
+}

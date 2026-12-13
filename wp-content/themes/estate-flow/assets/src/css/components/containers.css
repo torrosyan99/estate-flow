@@ -2,4 +2,12 @@
     .page-container {
         @apply max-w-365 mx-auto px-5;
     }
+
+    .section-mt {
+        @apply mt-20 max-md:mt-12
+    }
+
+    .section-py {
+        @apply py-20 max-md:py-12
+    }
 }

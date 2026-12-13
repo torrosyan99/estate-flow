@@ -33,10 +33,9 @@
             <nav aria-label="Header navigation" class="pb-px max-md:pb-0">
                 <?php
                 wp_nav_menu(array(
-                        'theme_location' => 'header-menu',
+                        'theme_location' => 'menu',
                         'container' => false,
-                        'menu_class' => 'flex items-center gap-4 max-md:flex-col max-md:items-start',
-
+                        'menu_class' => 'header-menu'
                 ))
                 ?>
             </nav>
@@ -47,5 +46,3 @@
     </div>
 
 </header>
-</body>
-</html>

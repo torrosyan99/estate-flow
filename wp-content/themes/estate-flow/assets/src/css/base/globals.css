@@ -5,9 +5,11 @@
     --color-accent: #1858D8;
     --color-page: #F6F8FB;
     --color-surface: #FFFFFF;
+    --color-surface-muted: #DFE6EF80;
     --color-muted: #65748B;
     --color-line: #DFE6EF;
     --color-footer: #0C1C33;
+
 
     --shadow-default:  rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     --radius-button: 8px;
