@@ -21,6 +21,14 @@ function estateflow_register_taxonomies() {
         'show_in_rest' => true,
         'show_admin_column' => true,
     ]);
+
+    register_taxonomy('property_amenity', 'property', [
+        'label'        => 'Удобства',
+        'hierarchical' => true,
+        'public'       => false,
+        'show_ui'      => true,
+        'show_in_rest' => true,
+    ]);
 }
 
 

@@ -1,0 +1,59 @@
+@layer components {
+    .form-control {
+        @apply block w-full rounded-button border border-line bg-page/50 px-3 py-2.5
+        text-sm font-medium text-primary placeholder:text-muted focus:border-accent focus:outline-accent;
+    }
+
+    select.form-control:invalid {
+        @apply text-muted;
+    }
+
+    .property-filters .form-control {
+        @apply h-10.5 bg-surface px-2 py-0 text-muted max-md:h-9.5 max-md:text-xs;
+    }
+
+    .property-filters input[type=number] {
+        appearance: textfield;
+    }
+
+    .property-filters input::-webkit-inner-spin-button {
+        appearance: none;
+    }
+
+    .pagination .page-numbers {
+        @apply grid size-10 place-items-center rounded-button border border-line text-sm font-bold max-[360px]:size-8;
+    }
+
+    .pagination .current, .pagination a:hover {
+        @apply border-accent bg-accent text-surface;
+    }
+}
+
+.filter-select .select__trigger {
+    @apply h-10.5 min-h-auto gap-1.5 rounded-button border border-line bg-surface px-2 font-semibold text-muted
+    max-md:h-9.5 max-md:gap-1;
+}
+
+.filter-select .icon, .filter-select .select__trigger svg {
+    @apply size-4 shrink-0 bg-transparent text-muted max-md:size-3.5;
+}
+
+.filter-select .select__trigger > span:not(.icon) {
+    @apply truncate;
+}
+
+.filter-select .select__dropdown {
+    @apply border border-line p-1 font-medium;
+}
+
+.filter-select .select__button:hover {
+    @apply rounded-md bg-page text-accent;
+}
+
+.property-sort .select {
+    @apply w-31 text-primary max-md:w-24;
+}
+
+.property-sort .select__value {
+    @apply font-bold text-primary;
+}

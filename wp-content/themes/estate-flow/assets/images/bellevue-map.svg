@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430">
+  <defs>
+    <pattern id="blocks" width="52" height="44" patternUnits="userSpaceOnUse">
+      <path d="M3 5h17v14H3zm23 0h18v16H26zM5 26h15v13H5zm21 2h19v10H26z" fill="#e7e9e5" stroke="#e1e5df" stroke-width=".6" />
+    </pattern>
+  </defs>
+  <rect width="860" height="430" fill="#eef0eb"/>
+  <path fill="url(#blocks)" d="M0 0h860v430H0z"/>
+  <path d="M0 282c53-39 108-41 154-111C194 111 210 96 225 68c24-43-8-58 2-68H0z" fill="#d8e8de"/>
+  <path d="M0 239c44-22 106-64 131-117 21-44 23-80 35-122H0z" fill="#cce4ed"/>
+  <path d="M0 216c55-26 90-59 113-101 18-32 25-66 39-115" fill="none" stroke="#bfdae6" stroke-width="2"/>
+  <path d="M303 31h213v150H303z" rx="12" fill="#d8ead8"/>
+  <path d="M568 230h105v111H568zM204 275h86v96h-86zM739 0h99v73h-99z" fill="#dbead9"/>
+  <path d="M408 72a36 36 0 1 0 0 72 36 36 0 1 0 0-72zm0-11a47 47 0 1 1 0 94 47 47 0 1 1 0-94z" fill="#f5f5ec" fill-rule="evenodd"/>
+  <circle cx="408" cy="108" r="29" fill="#cde5d1"/>
+  <path d="M323 55h174m-174 0v101m174-101v101m-174 0h174" stroke="#f2f4e9" stroke-width="4" fill="none"/>
+  <path d="M184 0v48l-17 48v89l-18 24v221M244 0v224l-9 38v168M303 0v430M516 0v430M566 0v430M682 0v430M741 0v430M840 0v430M0 52h860M0 178h860M0 222h860M0 276h860M0 346h860M0 397h860M370 179v251M455 179v251M628 0v222M783 52v378" stroke="#d9e0dd" stroke-width="10" fill="none"/>
+  <path d="M184 0v48l-17 48v89l-18 24v221M244 0v224l-9 38v168M303 0v430M516 0v430M566 0v430M682 0v430M741 0v430M840 0v430M0 52h860M0 178h860M0 222h860M0 276h860M0 346h860M0 397h860M370 179v251M455 179v251M628 0v222M783 52v378" stroke="#fff" stroke-width="7" fill="none"/>
+  <path d="M57 229c70-9 95-7 158-7h645" stroke="#d6dedd" stroke-width="17" fill="none"/>
+  <path d="M57 229c70-9 95-7 158-7h645" stroke="#fff" stroke-width="14" fill="none"/>
+  <path d="M516 0v430M682 0v430" stroke="#fefefe" stroke-width="11" fill="none"/>
+  <g fill="#627585" font-family="Arial,sans-serif" font-size="11.5" text-anchor="middle">
+    <text x="365" y="226">Main Street</text><text x="764" y="226">Main Street</text>
+    <text x="373" y="56">NE 4th Street</text><text x="628" y="182">NE 1st Street</text>
+    <text x="391" y="350">SE 3rd Street</text><text x="660" y="401">SE 4th Street</text>
+    <text transform="translate(519 109) rotate(-90)">Bellevue Way NE</text>
+    <text transform="translate(519 337) rotate(-90)">Bellevue Way SE</text>
+    <text transform="translate(685 120) rotate(-90)">108th Ave NE</text>
+    <text transform="translate(306 315) rotate(-90)">100th Ave SE</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="408" y="112" fill="#48775a">Downtown Park</text>
+    <text x="620" y="303" fill="#48775a">Surrey Downs</text>
+    <text x="83" y="75" fill="#547f96">Meydenbauer Bay</text>
+    <text x="403" y="309" fill="#697d8d">OLD BELLEVUE</text>
+  </g>
+</svg>

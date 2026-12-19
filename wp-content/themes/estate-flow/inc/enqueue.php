@@ -6,6 +6,11 @@ function estateflow_enqueue_assets() {
         false, $version, 'all');
 
     wp_enqueue_script('estateflow-main-js', get_theme_file_uri("assets/js/main.js"), false, $version, true);
+
+    if (is_singular('property') || is_post_type_archive('property')
+            || is_page_template(['inc/template-contact.php', 'inc/template-properties.php'])) {
+        wp_enqueue_script('estateflow-listings', get_theme_file_uri('assets/js/listings.js'), ['estateflow-main-js'], $version, true);
+    }
 }
 
 

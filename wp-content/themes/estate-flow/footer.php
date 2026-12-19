@@ -69,7 +69,7 @@
             <div class="flex flex-wrap items-center gap-2 [&_a]:hover:text-surface">
                 <a href="<?= esc_url(get_privacy_policy_url() ?: '#'); ?>">Privacy Policy</a>
                 <span aria-hidden="true">&bull;</span>
-                <a href="#">Terms of Use</a>
+                <a href="<?= esc_url(home_url('/terms-of-use/')); ?>">Terms of Use</a>
             </div>
         </div>
     </div>
